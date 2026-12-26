@@ -1,16 +1,81 @@
-# React + Vite
+Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Demo
 
-Currently, two official plugins are available:
+"Open Todo List App" (PASTE_YOUR_VERCEL_URL_HERE)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+About
 
-## React Compiler
+A full-stack To-Do List application built using React, Node.js, Express.js, and MongoDB.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Features
 
-## Expanding the ESLint configuration
+- Add new tasks
+- View all tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as Completed
+- View Pending tasks
+- Search tasks
+- Data stored in MongoDB
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Technologies Used
+
+- React.js
+- Vite
+- CSS
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- Axios
+
+Project Structure
+
+Todo_List_App/
+├── frontend/
+│   ├── src/
+│   └── package.json
+└── backend/
+    ├── config/
+    ├── controllers/
+    ├── models/
+    ├── routes/
+    ├── services/
+    ├── server.js
+    └── package.json
+
+How to Run Locally
+
+Backend
+
+cd backend
+npm install
+
+Create a ".env" file inside the backend folder:
+
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+
+Start backend:
+
+npm start
+
+Frontend
+
+cd frontend
+npm install
+npm run dev
+
+API Endpoints
+
+Method| Endpoint| Description
+GET| /api/tasks| Get all tasks
+GET| /api/tasks/:id| Get task by ID
+POST| /api/tasks| Create task
+PUT| /api/tasks/:id| Update task
+DELETE| /api/tasks/:id| Delete task
+
+Author
+
+Abhishek Awari
